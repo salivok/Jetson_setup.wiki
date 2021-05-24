@@ -11,8 +11,9 @@
 *  part of SDK, already installed
 ## Tensorflow
 * Installed from Jetson Zoo
+* https://elinux.org/Jetson_Zoo
 ## Hello Ai, pytorch, tensorflow (realsense)
-* installed from source (next part)
+* installed from source (next part) 
 ## Librealsense building From Source
 * Ubuntu 14.04/16.04/18.04
 * Ensure apt-get is up to date
