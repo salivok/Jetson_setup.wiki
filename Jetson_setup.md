@@ -12,6 +12,6 @@
   > make -j4
   > sudo make install
 *  update your PYTHONPATH environment variable to add the path to the pyrealsense library
-export PYTHONPATH=$PYTHONPATH:/usr/local/lib
-Alternatively, copy the build output (librealsense2.so and pyrealsense2.so) next to your script.
-Note: Python 3 module filenames may contain additional information, e.g. pyrealsense2.cpython-35m-arm-linux-gnueabihf.so)
+> export PYTHONPATH=$PYTHONPATH:[full path to the exact python executable}
+* Alternatively, copy the build output (librealsense2.so and pyrealsense2.cpython-35m-arm-linux-gnueabihf.so) next to your script.
+> copy librealsense2.so pyrealsense.so to usr/lib/python3/pyrealsense2
