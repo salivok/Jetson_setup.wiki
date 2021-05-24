@@ -1,19 +1,19 @@
 # Install Nvidia SDK
-# Install python 3.6
+## Install python 3.6
 * only this version works because of compatibility issues
 > sudo apt-get update  
 > sudo apt-get install python3.6
 
-# NUMPY
+## NUMPY
 * Only works with specific version because of compatibility issue
 >  pip3 install numpy==1.19.4
-#  OpenCV
+##  OpenCV
 *  part of SDK, already installed
-# Tensorflow
+## Tensorflow
 * Installed from Jetson Zoo
-# Hello Ai, pytorch, tensorflow (realsense)
+## Hello Ai, pytorch, tensorflow (realsense)
 * installed from source (next part)
-# Librealsense building From Source
+## Librealsense building From Source
 * Ubuntu 14.04/16.04/18.04
 * Ensure apt-get is up to date
   > sudo apt-get update && sudo apt-get upgrade
