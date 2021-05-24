@@ -11,7 +11,7 @@
   > cmake ../ -DBUILD_PYTHON_BINDINGS:bool=true -DPYTHON_EXECUTABLE=[full path to the exact python executable} (python3)
   > make -j4
   > sudo make install
-update your PYTHONPATH environment variable to add the path to the pyrealsense library
+*  update your PYTHONPATH environment variable to add the path to the pyrealsense library
 export PYTHONPATH=$PYTHONPATH:/usr/local/lib
 Alternatively, copy the build output (librealsense2.so and pyrealsense2.so) next to your script.
 Note: Python 3 module filenames may contain additional information, e.g. pyrealsense2.cpython-35m-arm-linux-gnueabihf.so)
