@@ -1,4 +1,4 @@
-Librealsense building From Source
+* Librealsense building From Source
 Ubuntu 14.04/16.04/18.04
 Ensure apt-get is up to date
   sudo apt-get update && sudo apt-get upgrade
