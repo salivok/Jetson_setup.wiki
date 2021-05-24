@@ -1,8 +1,12 @@
-* # Librealsense building From Source
+# Install python 3.6
+* only this version works because of compatibility issues
+> sudo apt-get update
+> sudo apt-get install python3.6
+# Librealsense building From Source
 * Ubuntu 14.04/16.04/18.04
 * Ensure apt-get is up to date
   > sudo apt-get update && sudo apt-get upgrade
-* Install python3.6
+* Make sure python3.6 is intalled
   > sudo apt-get install python python-dev or sudo apt-get install python3 python3-dev
 * Run the top level CMake command with the following additional flag -DBUILD_PYTHON_BINDINGS:bool=true:
   > git clone
